@@ -1,0 +1,4 @@
+# Configurações locais
+.env
+.env.*
+!.env.example
